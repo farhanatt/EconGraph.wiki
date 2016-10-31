@@ -1,6 +1,6 @@
 Critics: use the links below to leave your critique. **Be sure to read this week's [[notebook entry|Notebook]] first.**
 
-   + [[November 1|Critique-1]] Ross -> Farhan, Tiffany-> Ross, Farhan -> Tiffany
+   + [[November 1|Critique-1]] Ross -> Farhan, Tiffany -> Ross, Farhan -> Tiffany
    + [[November 8|Critique-2]]
    + [[November 15|Critique-3]]
    + [[November 22|Critique-4]]
