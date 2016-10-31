@@ -7,7 +7,7 @@ done by hand, with both written words and graphs being taken note of, which is
 done simultaneously with listening to lectures. This doesn't sound like a
 terrible experience; however, I believe it can be vastly improved.  Much of the
 frustration is rooted in the fact that lecture slides often contain major points
-or leading questions of a lecture, but don't answer these questions. Rather, the
+or leading questions of a lecture, but don't elaborate on these points or answer these questions. Rather, the
 answers or explanations are given verbally. It goes without saying that 
 assessments revolve around the answers to the major questions and therefore the
 things _said_ in class. As a result, it's often important to be able to 
@@ -28,10 +28,10 @@ but ideally all types of economics graphs would be possible to generate.
 
 A DSL is appropriate for our users because of several reasons.  Most importantly,
 I believe that it's appropriate because note-taking involves language. Thus, if 
-we want to improve note-taking, we should do it with some form of language.  We
+we want to improve note-taking, we should do it with a language.  We
 need to create some way of creating graphs without interfering too much with
 the flow of taking notes in a human language, so a language versus an app 
-makes a lot of sense in this case.
+makes a lot of sense in this case.  Ideally, our language would be very similar to the language the notes are being taken in to minimize disruption of the regular note-taking process.  
 
 Furthermore, since we want to improve note taking by moving it from hand-written
 to on a computer, it requires some sort of programming language. However, since
