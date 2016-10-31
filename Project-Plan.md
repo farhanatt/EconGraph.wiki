@@ -16,6 +16,11 @@ To ensure language implementation is of high quality, we can use unit tests to e
 | 11/28 | Implement functionality to transform graphs      | 
 | 12/05 | Feature: Ability for users to save graphs and call them with their own function calls      | 
 
+*Goal for 11/07 critique:*
+- Decide/be happy with decision on host language
+- Create list of graphs to be supported in the language
+- Have an idea of preliminary syntax or draft for tentative syntax
+
 ## Contingency plan
 The biggest issue I foresee myself facing is wrestling with Jupyter notebook, the note taking app my DSL will run in.  Working in the context of the app will likely create some obstacles.  I expect that working in the context of Jupyter notebook (the notebook) will cause some implementation challenges.  For example, one challenge I've already encountered is that building an external DSL is very difficult because it would require implementing a language kernel for the notebook.  Because of this, I've changed my plan from building an external DSL to building an internal DSL.  To solve implementation challenges like this one, my plan is to essentially concede and accept the standard behavior of the notebook.  Rather than spending too much time wrestling with perfect implementation, I would sacrifice some of the design of the DSL in the short term, in order to implement a DSL that actually functions in the notebook. 
 
