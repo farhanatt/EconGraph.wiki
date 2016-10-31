@@ -1,8 +1,9 @@
 # Project description
 
 ## Motivation
-EconGraph helps students in economics courses take notes more easily. EconGraph is a DSL that allows students to easily create images of economics graphs in their notes.  Currently, students' 
-experience of taking notes in economics classes is less than ideal. Note-taking is
+EconGraph helps students in economics courses take notes more easily. EconGraph is a DSL that allows students to easily create images of economics graphs in their notes.  
+
+Currently, students' experience of taking notes in economics classes is less than ideal. Note-taking is
 done by hand, with both written words and graphs being taken note of, which is
 done simultaneously with listening to lectures. This doesn't sound like a
 terrible experience; however, I believe it can be vastly improved.  Much of the
