@@ -23,21 +23,26 @@ Ross' critique was very useful.  He correctly pinpointed my main current issue a
 
 ## Description
 
-**TODO:** Fill in this part with information about your work this week:
-important design decisions, changes to previous decisions, open questions,
-exciting milestones, preliminary results, etc. Feel free to include images
-(e.g., a sketch of the design or a screenshot of a running program), links to
-code, and any other resources that you think will help clearly convey your
-design process.
+This week, I struggled mostly with understanding the constraints of my project.  A major chunk of time was spent dwelling over whether working with Jupyter notebook is a good decision, and playing around with it to see its limitations and advantages.  After Ross' critique, I went and tried to see how I would generate a graph using a potentially external DSL working with `matplotlib`.  This was a major part of me sticking with Jupyter notebook.  In order to generate graphs with matplotlib using a text editor and terminal, you'd have to specify an output file, and the graph wouldn't even be integrated with your notes.  This was not something I wanted to work with, even with a version 0 design, since the value proposition of the DSL is very strongly dependent on the DSL working to create graphs inline with your notes.
+
+After this, I worked with creating some graphs in matplotlib in Jupyter, and seeing how to import libraries and functions into notebooks.  Working with matplotlib showed me some major issues with using a graphing library and gave me some ideas for syntax.  A notable insight is that I want to avoid quantitativeness as much as possible.  Having to be specific with numbers when it comes to slope or intercepts makes the process much slower.  If there are transformations to be done, having it be as qualitative (Slope up, slope down, etc.) as possible would make it much easier on users.  The graphs I created with matplotlib are graphs that I want to support in the language, so this will help for the internal representation when I do implement my language.  
+
+Finally, I worked a bit with creating Python programs.  I have used Python, but not extensively, so I started writing simple programs to get a feel of how I my DSL will have to integrate with Python since it's an internal DSL.  
 
 ## Questions
 
 **What is the most pressing issue for your project? What design decision do
 you need to make, what implementation issue are you trying to solve, or how
 are you evaluating your design and implementation?**
+The most pressing issue is syntax.  As Ross pointed out in the critique, one of the major issues with choosing an internal DSL is getting rid of the Python host language flavor.  While having the Python code cells in Jupyter function as REPLs makes things slightly easier, how can I make the language as fluid and convenient as possible?  One specific issue is calling the library.  Our Scala regular expression and Piconot assignments give me a good idea of how to cleanly call the library without specifying the library name every single time, but I will have to check that the same functionality is available in Python.  
 
 **What questions do you have for your critique partners? How can they best help
 you?**
+My biggest worry at this point is regarding implementation.  I'm working with learning a couple new tools, which could both affect how I implement my syntax: Jupyter notebook and python.  How do I best make progress on learning these tools while beginning to actually implement my language? 
+
+The second issue is regarding syntax.  I am struggling to come up with ideas on how to make the syntax as fluid as possible.  I'll probably need some input from my critique partners on what makes sense to include in the language, and how to make my language less API-like and more a language.
 
 **How much time did you spend on the project this week? If you're working in a
 team, how did you share the labor?**
+
+I spent less time than I would've liked on this project this week due to thesis-related reasons.  I probably spent 2-3 hours outside of class not including the language design and implementation overview assignment on the project. 
