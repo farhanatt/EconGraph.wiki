@@ -9,13 +9,6 @@ Overall, the critique was very helpful in getting me started on removing host la
 
 ## Description
 
-**TODO:** Fill in this part with information about your work this week:
-important design decisions, changes to previous decisions, open questions,
-exciting milestones, preliminary results, etc. Feel free to include images
-(e.g., a sketch of the design or a screenshot of a running program), links to
-code, and any other resources that you think will help clearly convey your
-design process.
-
 This week, I worked on implementing a prototype of my DSL.  My hope was that in the process of actually developing the prototype, I would run into implementation limitations that would influence my design, as well as generally have to make design decisions as I worked.  My initial idea for syntax, back in the `project-ideas` assignment, could be described as a JSON-like syntax.  It would look similar to the following block of code: 
 
 ```
