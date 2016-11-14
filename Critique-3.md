@@ -1,3 +1,3 @@
-Critique by: _replace with your name_
+Critique by: Ross Wollman
 
 _replace with critique_
