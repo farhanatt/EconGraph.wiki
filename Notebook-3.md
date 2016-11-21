@@ -2,22 +2,17 @@
 
 ## Last week's critique
 
-**TODO:** Fill in this part with a summary and reflection on the critque you
-received for last week's work. Answer questions such as:  How, specifically, did
-the feedback help improve the project? Did the feedback point out or offer
-something you hadn't considered? Did it help you make a design decision? Was it 
-helpful in addressing the most pressing issues in your project? How will you
-incorporate the feedback into your work? Will you change something about the 
-design, implementation, or evaluation as a result?
+Ross' critique focused on syntax, which I highlighted as my main concern in last week's notebook entry.  
+
+The first suggestion was to remove the need to call `.show()` multiple times.  This is something I definitely want to implement, with a syntax similar to what Ross suggests.  Having the ability to attach the curves to a single graph would be very nice; however, this is lower priority for now since other core features need to be completed, and it will require reading up more on matplotlib to figure out how to do this.   
+
+Another suggestion in the critique was to remove string arguments if they aren't needed, and instead replace them with methods.  This is an idea I want to implement, as I agree that string arguments are unnecessary and the accepted arguments could be ambiguous.  However, the issue is finding the appropriate method names.  For example, Ross suggested instead of `shift("up")`, I could just have `.up()`.  However, `.up()` isn't very clear since it could refer to both the shift and slope of the curve.    
+
+As for method chaining, I'm already allowing that in my current syntax, and I'm not too attracted to the idea of introducing methods such as `with` that don't provide much purpose other than making the DSL read more like natural language.
 
 ## Description
 
-**TODO:** Fill in this part with information about your work this week:
-important design decisions, changes to previous decisions, open questions,
-exciting milestones, preliminary results, etc. Feel free to include images
-(e.g., a sketch of the design or a screenshot of a running program), links to
-code, and any other resources that you think will help clearly convey your
-design process.
+This week, I've been working on implementing more graphs and features to be supported.  I've started to realize that matplotlib is even more difficult to work with than I initially thought.  Creating a lot of the graphs that I want to is not always easy since there's some math involved and it isn't always clear how to express the math or equations that are needed.  Furthermore, my initial vision for the DSL was that every curve would have the same features or transformations available.  However, I quickly realized that each curve needs to behave differently since the transformations or adjustments to each curve is different.  So most of my time working on this project during the week has been spent on deciding what to support and implementing these for each curve.  
 
 ## Questions
 
