@@ -15,13 +15,8 @@ As for method chaining, I'm already allowing that in my current syntax, and I'm 
 This week, I've been working on implementing more graphs and features to be supported.  I've started to realize that matplotlib is even more difficult to work with than I initially thought.  Creating a lot of the graphs that I want to is not always easy since there's some math involved and it isn't always clear how to express the math or equations that are needed.  Furthermore, my initial vision for the DSL was that every curve would have the same features or transformations available.  However, I quickly realized that each curve needs to behave differently since the transformations or adjustments to each curve is different.  So most of my time working on this project during the week has been spent on deciding what to support and implementing these for each curve.  
 
 ## Questions
+I really need to implement more graphs and their transformations.  I've focused too much time on identifying issues with the current syntax design and perfecting them with a small number of graphs, so I need to spend time on actually implementing more graphs and curves.
 
-**What is the most pressing issue for your project? What design decision do
-you need to make, what implementation issue are you trying to solve, or how
-are you evaluating your design and implementation?**
+How can I further improve my syntax from what you've seen?  One concern I have is better naming, but also how to make the language more fluid.  Yes, method chaining helps and makes sense, but I sometimes feel that I'm limited to chaining one or two methods together, which results in a DSL that feels more API-like.   
 
-**What questions do you have for your critique partners? How can they best help
-you?**
-
-**How much time did you spend on the project this week? If you're working in a
-team, how did you share the labor?**
+This week I spent about 4 hours outside of class working on the project.  I spent my time working on implementing more curves, specifically the production possibilities curve, and refactoring code to support improved syntax based on comments in previous critiques. 
