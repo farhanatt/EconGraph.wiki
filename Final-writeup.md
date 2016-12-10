@@ -26,12 +26,36 @@ g.plot(
 )
 ```
 
-The language revolves around the `Graph` object, which represents the "graph" elements, such as the axes and actual plot.  The `Graph` object is also responsible for plotting the curves.  The syntax provides an advantage for users over other general purpose graphing libraries because of the lack of quantitative specification required.  In economics, especially in introductory economics, of interest is the movement and trends of curves rather than specific numbers.  
+The language revolves around the `Graph` object, which represents the "graph" elements, such as the axes and actual plot.  The `Graph` object is also responsible for plotting the curves.  
 
-The design of this language can be described as heavily geared towards ease of use to create standard economics graphs, but also providing the ability to produce transformations on standard graphs to create a wider variety of graphs.
+There are no other DSLs in this domain, so the closest comparable are general graphing libraries.  The syntax provides an advantage for users over other general purpose graphing libraries because of the lack of quantitative specification required.  In economics, especially in introductory economics, of interest is the movement and trends of curves rather than specific numbers.  Thus, allowing users to simply say `DemandCurve()`, and have a standard demand curve appear is of great benefit.  Other graphing libraries, at best, would require users to specify x and y coordinates of the curve, and be much more precise.  The syntax purposely avoids quantitative specifications.  This is time consuming and requires much more effort than is efficient while listening to a lecture.  Thus, a mostly qualitative DSL is the biggest advantage of this syntax.  
 
-A program in my language will call a series of functions that represent elements of graphs. These can be specific curves, axes labels, line intersections, and more. These functions will in some way accept parameters that will represent transformations to graphs.
+As noted above, the main data structure in EconGraph is the `Graph()` object.  This holds all information pertaining to the graph being generated.  Furthermore, each curve is an object that has methods that transform and customize the curve.  There are no control flow structures in the DSL, as they are generally not needed in the process of creating economics graphs.
 
-When a program runs, these functions will be evaluated, and the intermediate representation will be generated, which will be some code valid for an existing, general graphing library. This will then be run and an image for the specified graph will be created.
+In terms of errors, syntax errors are limited to calling functions that don't exist. There is risk of semantic errors where users generate graphs that they weren't expecting.  Error handling is communicated through Jupyter notebook, with standard Python error messages for syntax errors.  I do handle type errors, printing relatively informative error messages when wrong input types are provided.  This is a much better alternative than long, scary python errors that can appear for type errors.
 
-There is some risk of errors in this language. Syntax errors will likely be limited to calling functions that don't exist. There is risk of semantic errors where users generate graphs that they weren't expecting. In terms of syntax errors, we will communicate this using the console of the note taking app that the DSL runs in. For semantic errors, we will only be able to communicate the error when the image is generated. We can design the language to be very clearly named for the function calls so users rarely generate graphs they don't expect. However, this will be more difficult for transformations, which will need to be more quantitative. It will be interesting to explore if there are ways to generate transformations using less quantitative language, and with language that is easier to quickly understand.
+## Example Programs
+To get a better sense of the syntax and design of the language, an example program is below. 
+
+This program shows off a wide array of the features in EconGraph.  The `graph` variable is an instance of `Graph()`.  This holds all information pertaining to a particular graph.  We can set the title and axes scales, and mark and annotate points using methods on the graph object.  The `setLabels()` method takes in a "type" of graph, such as money market or loanable funds, and sets the labels and titles appropriately.  The most important method is `plot()`.  This takes in an arbitrary number of curve objects, such as `DemandCurve()` and `SupplyCurve()` and plots these curves on the graph.  The curves can be transformed through their methods, including `increase()`, which plots the appropriate curve showing an increase in demand or supply.     
+```
+graph = Graph()
+graph.setAxes(0, 100, 0, 100)
+graph.setLabels(MoneyMarket)
+graph.plot(
+    DemandCurve().increase(),
+    SupplyCurve().decrease()
+)
+graph.annotate_point('original equilibrium', (50,50), (30,10))
+graph.mark_point("hello",10)
+```
+
+Here's the output:
+
+![](https://s3-us-west-2.amazonaws.com/farhan-dsl/Screen+Shot+2016-12-10+at+12.38.07+AM.png)
+
+## Language Implementation
+
+
+## Evaluation
+
